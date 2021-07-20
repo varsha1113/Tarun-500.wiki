@@ -1,0 +1,1 @@
+![free](https://www.freepik.com/free-vector/flat-horizontal-sale-banner-template-with-photo_15591605.htm)
